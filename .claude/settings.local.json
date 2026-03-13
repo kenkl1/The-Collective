@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(superdesign --version)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(superdesign --help)",
+      "Bash(superdesign get-design:*)",
+      "Bash(cd \"E:/多角色2\" && npm install)",
+      "Bash(cd \"E:/多角色2\" && npm start)",
+      "Bash(netstat -ano | findstr :300)",
+      "Bash(netstat -ano | findstr :3002)",
+      "Bash(taskkill /F /PID 13696)",
+      "Bash(taskkill //F //PID 13696)",
+      "Bash(taskkill //F //PID 30028)",
+      "Bash(taskkill //F //PID 5604)",
+      "Bash(taskkill //F //PID 20444)",
+      "Bash(taskkill //F //PID 34232)",
+      "Bash(taskkill //F //PID 33496)",
+      "Bash(cd \"E:\\\\多角色2\\\\server\" && node server.js)",
+      "Bash(taskkill //F //PID 37596)"
+    ]
+  }
+}

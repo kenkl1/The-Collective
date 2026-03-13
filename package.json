@@ -1,0 +1,13 @@
+{
+  "name": "multi-role-chat",
+  "version": "1.0.0",
+  "description": "本地多角色 AI 聊天室",
+  "main": "start.js",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "openai": "^4.20.0"
+  }
+}
